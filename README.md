@@ -4,7 +4,7 @@
 </p>
 
 <!-- DATE_PLACEHOLDER -->
-Hoje é dia **30/Dec/2026**
+Hoje é dia **31/Dec/2026**
 <!-- END_DATE_PLACEHOLDER -->
 
 <div>
